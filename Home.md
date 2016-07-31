@@ -16,7 +16,7 @@ In the following sections, we will go over the set up required to run the code f
 
 ## Prerequisites
 
-You will need a modern version of Python 3 to run the code (3.4+ recommended). It will need the ``numpy``, ``matplotlib``, ``scipy``, and ``scikit-learn`` modules. These can be installed using Macports for Mac or ``apt-get`` on Linux systems. An example installation process for Macs is the following:
+You will need a modern version of Python 3 to run the code (3.4+ recommended). It will need the ``numpy``, ``matplotlib``, ``scipy``, and ``scikit-learn`` modules. These can be installed using Macports for Mac or ``apt-get`` on Linux systems. An example installation process for Mac is the following:
 
 ```
 sudo port install python34
