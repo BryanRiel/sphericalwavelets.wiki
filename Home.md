@@ -10,7 +10,7 @@ You can use git to clone the repository:
 
 You must then include the source directory in your ''PYTHONPATH'':
 
-``export PYTHONPATH=/location/of/sphericalwavelets/src:$PYTHONPATH``
+``export PYTHONPATH=/path/to/sphericalwavelets:$PYTHONPATH``
 
 In the following sections, we will go over the set up required to run the code for an example of a GPS velocity field of Southern California. Note that all of the data shown here can be found in the ``test`` subdirectory.
 
