@@ -51,7 +51,7 @@ reg = l2                ; type of regularization: l1 or l2
 
 With the above configuration, our velocity data is stored in the file ``cmm4_velocities.txt``, and the column layout is specified using the ``format`` key. The key ``griddir`` specifies the location of the previously generated wavelet grids for the study area. The output parameters will be saved in the HDF5 file ``waveletCoeffs.h5``. We have specified that we want to use ``poisson`` wavelets with an ``mporder`` of 2. The maximum and minimum scale is 9 and 0, respectively. ``nthresh`` is the minimum number of GPS points required within the coverage of wavelet to keep it in the inversion. Additionally, we have supplied a bounding box using the ``latmin``, ``latmax``, ``lonmin``, and ``lonmax`` keys to subset stations that fall within that box. If these are omitted, then all stations will be included in the inversion. Finally, we have specified that we are using ``kfold`` cross-validation. If we had selected ``fixed`` for ``xval``, then a ``penalty`` of 10 will be used. Finally, we will be using an L2 regularization scheme.
 
-==== Estimating wavelet coefficients ====
+# Estimating wavelet coefficients
 
 We can now run the main inversion script, ``EstimateCoefficients.py``, using the configuration saved in the file ``proc.cfg``:
 
@@ -61,7 +61,7 @@ EstimateCoefficients.py proc.cfg
 
 The wavelet coefficients will be saved in the output file specified in the configuration file. Also, if ``kfold`` or ``gcv`` cross-validation was specified, images of the cross-validation performance will be generated.
 
-==== Viewing results and generating output grids ====
+# Viewing results and generating output grids 
 
 The script ``ViewFields.py`` will read in the estimated wavelet coefficients and handle visualization of the results. Additionally, it can generate grids in both HDF5 and Matlab formats in case you want to view the results with your own Matlab scripts. We will first need to set up a plotting configuration file:
 
